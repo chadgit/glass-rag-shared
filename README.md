@@ -266,3 +266,5 @@ The MCP server enables external agents and tools to query Glass state, forming t
 9. **MCP server** allows external systems to participate
 
 This architecture ensures that every interaction benefits from accumulated knowledge while keeping the system observable, budget-aware, and maintainable.
+
+Copyright 2026 - Kimbodo LLC. All Rights Reserved.  
